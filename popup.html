@@ -1,1 +1,87 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SELLER AI</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="header">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>SELLER AI</h1>
+          <p>YOUR E-COMMERCE COPILOT</p>
+        </div>
+      </div>
+      <span class="status">● READY</span>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <h2>Grow your sales.</h2>
+        <p>Turn any product into a marketing strategy.</p>
+      </section>
+
+      <section class="product">
+        <div class="section-title">CURRENT PRODUCT</div>
+        <div id="productInfo" class="product-info">
+          <span class="placeholder">
+            Open a product page to get started.
+          </span>
+        </div>
+        <button id="analyzeBtn" class="primary-btn">
+          Analyze Current Page →
+        </button>
+      </section>
+
+      <section class="tools">
+        <div class="section-title">AI MARKETING TOOLS</div>
+
+        <button class="tool-btn" id="adsBtn">
+          <span>✦</span>
+          <div>
+            <strong>Ad Copy Generator</strong>
+            <small>Create 3 different advertisements</small>
+          </div>
+          <span class="arrow">›</span>
+        </button>
+
+        <button class="tool-btn" id="videoBtn">
+          <span>▶</span>
+          <div>
+            <strong>UGC Video Script</strong>
+            <small>Create a 30-second video script</small>
+          </div>
+          <span class="arrow">›</span>
+        </button>
+
+        <button class="tool-btn" id="audienceBtn">
+          <span>◎</span>
+          <div>
+            <strong>Target Audience</strong>
+            <small>Discover your ideal customers</small>
+          </div>
+          <span class="arrow">›</span>
+        </button>
+      </section>
+
+      <div id="result" class="result" hidden></div>
+    </main>
+
+    <footer>
+      <span>SELLER AI</span>
+      <span>VERSION 1.0</span>
+    </footer>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
+
